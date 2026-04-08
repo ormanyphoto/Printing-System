@@ -1,0 +1,13 @@
+project_id = "hqsehralazutmupngdmz"
+
+[functions.shopify-sync]
+verify_jwt = false
+
+[functions.shopify-oauth]
+verify_jwt = false
+
+[functions.shopify-generate-variants]
+verify_jwt = false
+
+[functions.virus-scan]
+verify_jwt = false
